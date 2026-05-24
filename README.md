@@ -1,8 +1,25 @@
-# React + Vite
+# React Job Board UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive job board interface built using React.js and Vite. This project demonstrates reusable component architecture, props handling, and dynamic rendering using array mapping.
 
-Currently, two official plugins are available:
+## Features
+- Reusable React components
+- Dynamic job card rendering
+- Responsive UI layout
+- Clean modern design
+- Props-based data handling
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- React.js
+- JavaScript
+- CSS3
+- Vite
+- Lucide React
+
+## Learning Goals
+This project was built to practice:
+- Component structure
+- Props in React
+- Array mapping
+- UI composition
+- Project organization
